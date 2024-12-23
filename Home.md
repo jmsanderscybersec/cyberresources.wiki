@@ -14,3 +14,11 @@ by: Josh Sanders
 
 ## Secure Development Frameworks
 * NIST Secure Software Development Framework [https://csrc.nist.gov/projects/ssdf](https://csrc.nist.gov/projects/ssdf)
+
+# Standards
+
+## Standards
+* Update me
+
+## Guidance
+* NIST SP 800 Series [https://csrc.nist.gov/publications/sp800](https://csrc.nist.gov/publications/sp800)
