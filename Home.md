@@ -55,28 +55,28 @@ by: Josh Sanders
 * CWE Common Weakness Enumeration [https://cwe.mitre.org](https://cwe.mitre.org)
 * NVD NIST National Vulnerability Database [https://nvd.nist.gov](https://nvd.nist.gov)
 
-# **Cybersecurity Journals**
+# **Journals**
 * Journal of Cybersecurity [https://academic.oup.com/cybersecurity](https://academic.oup.com/cybersecurity)
 * Journal of Cybersecurity and Privacy [https://www.mdpi.com/journal/jcp](https://www.mdpi.com/journal/jcp)
 
-# **Cybersecurity Agencies**
+# **Agencies**
 * European Union Agency For Cybersecurity (ENISA) [https://www.enisa.europa.eu](https://www.enisa.europa.eu)
 * United States Cybersecurity Infrastructure Security Agency [https://www.cisa.gov](https://www.cisa.gov)
 * United States Department of Defense Office of the CIO [https://dodcio.defense.gov](https://dodcio.defense.gov)
 
-# **Cybersecurity News**
+# **News**
 * CISO Magazine [https://cisomag.com](https://cisomag.com)
 * Cyware Social [https://social.cyware.com/cyber-security-news-articles](https://social.cyware.com/cyber-security-news-articles)
 * The Hacker News [https://thehackernews.com](https://thehackernews.com)
 
-# **Cybersecurity Vendors**
+# **Vendors**
 * Amazon Web Services Security [https://aws.amazon.com/security/](https://aws.amazon.com/security/)
 * Google Cloud Security [https://cloud.google.com/security?hl=en](https://cloud.google.com/security?hl=en)
 * Microsoft Security Hub [https://learn.microsoft.com/en-us/security/](https://learn.microsoft.com/en-us/security/)
 * NVIDIA AI Cybersecurity [https://www.nvidia.com/en-us/solutions/ai/cybersecurity/](https://www.nvidia.com/en-us/solutions/ai/cybersecurity/)
 
-# **Cybersecurity Reports**
+# **Reports**
 * Verizon Data Breach Investigations Report [https://www.verizon.com/business/resources/reports/](https://www.verizon.com/business/resources/reports/)
 
-# **Cybersecurity Tools**
+# **Tools**
 * Metasploit [https://www.metasploit.com](https://www.metasploit.com)
