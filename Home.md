@@ -25,8 +25,11 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * OWASP Top 10 for Large Language Models [https://owasp.org/www-project-top-10-for-large-language-model-applications/](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
 
 ## Secure Development Frameworks
+* CSA CCM Cloud Security Alliance Cloud Controls Matrix [https://cloudsecurityalliance.org/research/cloud-controls-matrix](https://cloudsecurityalliance.org/research/cloud-controls-matrix)
+* ETSI EN 303 645 Consumer IOT [https://www.etsi.org/deliver/etsi_en/303600_303699/303645/02.01.01_60/en_303645v020101p.pdf](https://www.etsi.org/deliver/etsi_en/303600_303699/303645/02.01.01_60/en_303645v020101p.pdf)
 * NIST Secure Software Development Framework [https://csrc.nist.gov/projects/ssdf](https://csrc.nist.gov/projects/ssdf)
 * OWASP Software Assurance Maturity Model [https://owasp.org/www-project-samm/](https://owasp.org/www-project-samm/)
+* UL2900 [https://www.cybersecuritysummit.org/wp-content/uploads/2017/10/4.00-Justin-Heyl.pdf](https://www.cybersecuritysummit.org/wp-content/uploads/2017/10/4.00-Justin-Heyl.pdf)
 
 ## Testing Frameworks
 * MITRE ATT&CK [https://attack.mitre.org](https://attack.mitre.org)
