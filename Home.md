@@ -19,9 +19,15 @@ by: Josh Sanders
 
 ## AI Frameworks
 * NIST AI Risk Management Framework [https://www.nist.gov/itl/ai-risk-management-framework](https://www.nist.gov/itl/ai-risk-management-framework)
+* OWASP Top 10 for Large Language Models [https://owasp.org/www-project-top-10-for-large-language-model-applications/](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
 
 ## Secure Development Frameworks
 * NIST Secure Software Development Framework [https://csrc.nist.gov/projects/ssdf](https://csrc.nist.gov/projects/ssdf)
+* OWASP Software Assurance Maturity Model [https://owasp.org/www-project-samm/](https://owasp.org/www-project-samm/)
+
+## Testing Frameworks
+* MITRE ATT&CK [https://attack.mitre.org](https://attack.mitre.org)
+* OWASP Top 10 [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
 
 # **Laws and Regulations**
 * CFAA Computer Fraud and Abuse Act [https://uscode.house.gov/view.xhtml?req=(title:18%20section:1030%20edition:prelim)](https://uscode.house.gov/view.xhtml?req=(title:18%20section:1030%20edition:prelim))
