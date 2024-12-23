@@ -1,7 +1,7 @@
 **Welcome to the cyberresources wiki!**
 by: Josh Sanders
 
-# Frameworks
+# **Frameworks**
 
 ## General Security Frameworks
 * NIST Cybersecurity Framework [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
@@ -15,8 +15,8 @@ by: Josh Sanders
 ## Secure Development Frameworks
 * NIST Secure Software Development Framework [https://csrc.nist.gov/projects/ssdf](https://csrc.nist.gov/projects/ssdf)
 
-# Standards
+# **Standards**
 * Update me
 
-# Guidance
+# **Guidance**
 * NIST SP 800 Series [https://csrc.nist.gov/publications/sp800](https://csrc.nist.gov/publications/sp800)
