@@ -1,5 +1,6 @@
 **Welcome to the cyberresources wiki!**
-by: Josh Sanders
+
+by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.linkedin.com/in/joshuasanders83/)
 
 # **Frameworks & Standards**
 
