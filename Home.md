@@ -74,3 +74,9 @@ by: Josh Sanders
 * Google Cloud Security [https://cloud.google.com/security?hl=en](https://cloud.google.com/security?hl=en)
 * Microsoft Security Hub [https://learn.microsoft.com/en-us/security/](https://learn.microsoft.com/en-us/security/)
 * NVIDIA AI Cybersecurity [https://www.nvidia.com/en-us/solutions/ai/cybersecurity/](https://www.nvidia.com/en-us/solutions/ai/cybersecurity/)
+
+# **Cybersecurity Reports**
+* Verizon Data Breach Investigations Report [https://www.verizon.com/business/resources/reports/](https://www.verizon.com/business/resources/reports/)
+
+# **Cybersecurity Tools**
+* Metasploit [https://www.metasploit.com](https://www.metasploit.com)
