@@ -48,3 +48,9 @@ by: Josh Sanders
 * NIST SP 800-171 Protecting Controlled Unclassified Information [https://csrc.nist.gov/pubs/sp/800/171/r3/final](https://csrc.nist.gov/pubs/sp/800/171/r3/final)
 * NIST SP 800-204 DevSecOps [https://csrc.nist.gov/pubs/sp/800/204/d/final](https://csrc.nist.gov/pubs/sp/800/204/d/final)
 * NIST SP 800-207 Zero Trust Architecture [https://csrc.nist.gov/pubs/sp/800/207/final](https://csrc.nist.gov/pubs/sp/800/207/final)
+
+# **Vulnerability Databases**
+CVE Common Vulnerability Enumeration [https://www.cve.org](https://www.cve.org)
+CVSS Common Vulnerability Scoring System [https://www.first.org/cvss/](https://www.first.org/cvss/)
+CWE Common Weakness Enumeration [https://cwe.mitre.org](https://cwe.mitre.org)
+NVD NIST National Vulnerability Database [https://nvd.nist.gov](https://nvd.nist.gov)
