@@ -1,4 +1,4 @@
-**Welcome to the cyberresources wiki!**
+**Welcome to my cybersecurity wiki!**
 
 by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.linkedin.com/in/joshuasanders83/)
 
