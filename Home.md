@@ -1,12 +1,20 @@
 **Welcome to the cyberresources wiki!**
 by: Josh Sanders
 
-# **Frameworks**
+# **Frameworks & Standards**
 
-## General Security Frameworks
+## Security Frameworks
+* CIS Critical Security Controls [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+* ISO/IEC 27001:2022 [https://www.iso.org/standard/27001](https://www.iso.org/standard/27001)
+* ISO/IEC 27002:2022 [https://www.iso.org/standard/75652.html](https://www.iso.org/standard/75652.html)
 * NIST Cybersecurity Framework [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
 
-## General Privacy Frameworks
+## Risk Frameworks
+* CIS Risk Assessment Method [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+* ISO/IEC 27005:2022 [https://www.iso.org/standard/80585.html](https://www.iso.org/standard/80585.html)
+* NIST Risk Management Framework [https://csrc.nist.gov/projects/risk-management/about-rmf](https://csrc.nist.gov/projects/risk-management/about-rmf)
+
+## Privacy Frameworks
 * NIST Privacy Framework [https://www.nist.gov/privacy-framework](https://www.nist.gov/privacy-framework)
 
 ## AI Frameworks
@@ -15,8 +23,13 @@ by: Josh Sanders
 ## Secure Development Frameworks
 * NIST Secure Software Development Framework [https://csrc.nist.gov/projects/ssdf](https://csrc.nist.gov/projects/ssdf)
 
-# **Standards**
-* Update me
+# **Laws and Regulations**
+* CFAA Computer Fraud and Abuse Act [https://uscode.house.gov/view.xhtml?req=(title:18%20section:1030%20edition:prelim)](https://uscode.house.gov/view.xhtml?req=(title:18%20section:1030%20edition:prelim))
+* HIPAA Health Insurance Portability and Accountability Act [https://www.hhs.gov/hipaa/for-professionals/index.html](https://www.hhs.gov/hipaa/for-professionals/index.html)
+* HIPAA Security Rule [https://www.hhs.gov/hipaa/for-professionals/security/index.html](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+* HIPAA Privacy Rule [https://www.hhs.gov/hipaa/for-professionals/privacy/index.html](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html)
+* HIPAA Breach Notification Rule [https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html](https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html)
+* HITECH Act Enforcement Rule [https://www.hhs.gov/hipaa/for-professionals/special-topics/hitech-act-enforcement-interim-final-rule/index.html](https://www.hhs.gov/hipaa/for-professionals/special-topics/hitech-act-enforcement-interim-final-rule/index.html)
 
 # **Guidance**
 * NIST SP 800 Series [https://csrc.nist.gov/publications/sp800](https://csrc.nist.gov/publications/sp800)
