@@ -11,9 +11,11 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * ISO/IEC 27001:2022 [https://www.iso.org/standard/27001](https://www.iso.org/standard/27001)
 * ISO/IEC 27002:2022 [https://www.iso.org/standard/75652.html](https://www.iso.org/standard/75652.html)
 * NIST Cybersecurity Framework [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
+* SOC Service Organization Controls [https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services](https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services)
 
 ## Risk Frameworks
 * CIS Risk Assessment Method [https://www.cisecurity.org/controls](https://www.cisecurity.org/controls)
+* COBIT [https://www.isaca.org/resources/cobit#1](https://www.isaca.org/resources/cobit#1)
 * ISO/IEC 27005:2022 [https://www.iso.org/standard/80585.html](https://www.iso.org/standard/80585.html)
 * NIST Risk Management Framework [https://csrc.nist.gov/projects/risk-management/about-rmf](https://csrc.nist.gov/projects/risk-management/about-rmf)
 
@@ -36,7 +38,10 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * OWASP Top 10 [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
 
 # **Laws and Regulations**
+* CCPA California Consumer Privacy Act [https://oag.ca.gov/privacy/ccpa](https://oag.ca.gov/privacy/ccpa)
 * CFAA Computer Fraud and Abuse Act [https://uscode.house.gov/view.xhtml?req=(title:18%20section:1030%20edition:prelim)](https://uscode.house.gov/view.xhtml?req=(title:18%20section:1030%20edition:prelim))
+* GDPR General Data Protection Regulation [https://gdpr-info.eu](https://gdpr-info.eu)
+* GLBA Gramm-Leach-Bliley Act [https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act](https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act)
 * HIPAA Health Insurance Portability and Accountability Act [https://www.hhs.gov/hipaa/for-professionals/index.html](https://www.hhs.gov/hipaa/for-professionals/index.html)
 * HIPAA Security Rule [https://www.hhs.gov/hipaa/for-professionals/security/index.html](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
 * HIPAA Privacy Rule [https://www.hhs.gov/hipaa/for-professionals/privacy/index.html](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html)
@@ -54,6 +59,7 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * NIST SP 800-171 Protecting Controlled Unclassified Information [https://csrc.nist.gov/pubs/sp/800/171/r3/final](https://csrc.nist.gov/pubs/sp/800/171/r3/final)
 * NIST SP 800-204 DevSecOps [https://csrc.nist.gov/pubs/sp/800/204/d/final](https://csrc.nist.gov/pubs/sp/800/204/d/final)
 * NIST SP 800-207 Zero Trust Architecture [https://csrc.nist.gov/pubs/sp/800/207/final](https://csrc.nist.gov/pubs/sp/800/207/final)
+* ISA/IEC 62443 Industrial Control Systems [https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards](https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards)
 
 # **Vulnerability Databases**
 * CVE Common Vulnerability Enumeration [https://www.cve.org](https://www.cve.org)
