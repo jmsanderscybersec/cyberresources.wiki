@@ -80,6 +80,7 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * CISO Magazine [https://cisomag.com](https://cisomag.com)
 * Cyware Social [https://social.cyware.com/cyber-security-news-articles](https://social.cyware.com/cyber-security-news-articles)
 * The Hacker News [https://thehackernews.com](https://thehackernews.com)
+* The Record [https://therecord.media](https://therecord.media)
 
 # **Vendors**
 * Amazon Web Services Security [https://aws.amazon.com/security/](https://aws.amazon.com/security/)
@@ -92,3 +93,8 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 
 # **Tools**
 * Metasploit [https://www.metasploit.com](https://www.metasploit.com)
+
+# **Training**
+* Game of Active Directory [https://github.com/Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD)
+* Let's Defend [https://app.letsdefend.io/homepage](https://app.letsdefend.io/homepage)
+* TryHackMe [https://tryhackme.com](https://tryhackme.com)
