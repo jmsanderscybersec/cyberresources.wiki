@@ -92,7 +92,11 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * Verizon Data Breach Investigations Report [https://www.verizon.com/business/resources/reports/](https://www.verizon.com/business/resources/reports/)
 
 # **Tools**
-* Metasploit [https://www.metasploit.com](https://www.metasploit.com)
+* Metasploit Testing and Exploit Framework [https://www.metasploit.com](https://www.metasploit.com)
+* Nmap Port Scanner [https://nmap.org](https://nmap.org)
+* Nessus Vulnerability Scanner [https://www.tenable.com/products/nessus/nessus-essentials](https://www.tenable.com/products/nessus/nessus-essentials)
+* Burpsuite Web App Testing [https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install](https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install)
+* Wireshark Packet Analysis [https://www.wireshark.org](https://www.wireshark.org)
 
 # **Cryptography / Encryption**
 * FIPS197 AES [https://csrc.nist.gov/pubs/fips/197/final](https://csrc.nist.gov/pubs/fips/197/final)
