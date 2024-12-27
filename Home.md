@@ -94,6 +94,14 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 # **Tools**
 * Metasploit [https://www.metasploit.com](https://www.metasploit.com)
 
+# **Cryptography / Encryption**
+* FIPS197 AES [https://csrc.nist.gov/pubs/fips/197/final](https://csrc.nist.gov/pubs/fips/197/final)
+* FIPS203 KEM [https://csrc.nist.gov/pubs/fips/203/final](https://csrc.nist.gov/pubs/fips/203/final)
+* FIPS204 ML-DSA [https://csrc.nist.gov/pubs/fips/204/final](https://csrc.nist.gov/pubs/fips/204/final)
+* FIPS205 SLH-DSA [https://csrc.nist.gov/pubs/fips/205/final](https://csrc.nist.gov/pubs/fips/205/final)
+* RSA [https://people.csail.mit.edu/rivest/Rsapaper.pdf](https://people.csail.mit.edu/rivest/Rsapaper.pdf)
+* TLS 1.3 [https://datatracker.ietf.org/doc/html/rfc8446](https://datatracker.ietf.org/doc/html/rfc8446)
+
 # **Training**
 * Game of Active Directory [https://github.com/Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD)
 * Let's Defend [https://app.letsdefend.io/homepage](https://app.letsdefend.io/homepage)
