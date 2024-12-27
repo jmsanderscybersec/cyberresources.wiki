@@ -106,3 +106,4 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * Game of Active Directory [https://github.com/Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD)
 * Let's Defend [https://app.letsdefend.io/homepage](https://app.letsdefend.io/homepage)
 * TryHackMe [https://tryhackme.com](https://tryhackme.com)
+* CISSP Video Lecture Study Guide on UDemy [https://www.udemy.com/course/cissp-the-complete-exam-guide/learn/lecture/35421896#overview](https://www.udemy.com/course/cissp-the-complete-exam-guide/learn/lecture/35421896#overview)
