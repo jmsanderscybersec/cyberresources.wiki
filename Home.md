@@ -97,6 +97,7 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * Nessus Vulnerability Scanner [https://www.tenable.com/products/nessus/nessus-essentials](https://www.tenable.com/products/nessus/nessus-essentials)
 * Burpsuite Web App Testing [https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install](https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install)
 * Wireshark Packet Analysis [https://www.wireshark.org](https://www.wireshark.org)
+* How does your browser react to bad certificates [https://www.badssl.com](https://www.badssl.com)
 
 # **Cryptography / Encryption**
 * FIPS197 AES [https://csrc.nist.gov/pubs/fips/197/final](https://csrc.nist.gov/pubs/fips/197/final)
