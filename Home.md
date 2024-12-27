@@ -89,6 +89,8 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * NVIDIA AI Cybersecurity [https://www.nvidia.com/en-us/solutions/ai/cybersecurity/](https://www.nvidia.com/en-us/solutions/ai/cybersecurity/)
 
 # **Reports**
+* Crowdstrike Global Threat Report [https://go.crowdstrike.com/global-threat-report-2024](https://go.crowdstrike.com/global-threat-report-2024.html?utm_campaign=cao&utm_content=crwd-cao-amer-us-en-psp-x-wht-gtr-tct-x_x_x_x-x&utm_medium=sem&utm_source=goog&utm_term=threat%20report&cq_cmp=1705069828&cq_plac=&gad_source=1&gbraid=0AAAAAC-K3YTzAlBoacstJpCDFlGA7TxwP&gclid=Cj0KCQiAvbm7BhC5ARIsAFjwNHvRVAtYRGkZqpGGawG4Ni9X-oMG3MeyfrQO5xq9nvA9lCy_3OKE4o8aAj06EALw_wcB)
+* Darktrace State of AI Cybersecurity [https://darktrace.com/resources/state-of-ai-cyber-security-2024](https://darktrace.com/resources/state-of-ai-cyber-security-2024?s_kwcid=AL!14369!3!699010595450!b!!g!!ai%20cyber%20defence&utm_source=google&utm_medium=paidsearch&utm_campaign=us-fy24cyberai-bundle-demand&utm_id=combined&gclsrc=aw.ds&gad_source=1&gbraid=0AAAAABfpd3SKqf0KPEcZsYkDxw0QfmLdY&gclid=Cj0KCQiAvbm7BhC5ARIsAFjwNHsRe_ElTMVObDCgRmoUCBHQPL9PtusOJBgYFpjn4xVwJztNM_mBUlEaAoMdEALw_wcB#white-paper)
 * Verizon Data Breach Investigations Report [https://www.verizon.com/business/resources/reports/](https://www.verizon.com/business/resources/reports/)
 
 # **Tools**
@@ -98,6 +100,11 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * Burpsuite Web App Testing [https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install](https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install)
 * Wireshark Packet Analysis [https://www.wireshark.org](https://www.wireshark.org)
 * How does your browser react to bad certificates [https://www.badssl.com](https://www.badssl.com)
+* Fortinet Threat Map [https://threatmap.fortiguard.com](https://threatmap.fortiguard.com)
+* Sonicwall Attack Map [https://attackmap.sonicwall.com/live-attack-map/](https://attackmap.sonicwall.com/live-attack-map/)
+* VIM Cheat Sheet [https://vim.rtorr.com](https://vim.rtorr.com)
+* Ports [https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
+* OSI Model [https://en.wikipedia.org/wiki/OSI_model](https://en.wikipedia.org/wiki/OSI_model)
 
 # **Cryptography / Encryption**
 * FIPS197 AES [https://csrc.nist.gov/pubs/fips/197/final](https://csrc.nist.gov/pubs/fips/197/final)
