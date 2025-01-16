@@ -40,6 +40,7 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 ## Industry
 * Payments Security [https://www.pcisecuritystandards.org/document_library/](https://www.pcisecuritystandards.org/document_library/)
 * Defense Industrial Base Security [https://dodcio.defense.gov/cmmc/About/](https://dodcio.defense.gov/cmmc/About/)
+* HiTrust [https://hitrustalliance.net/the-hitrust-assurance-program](https://hitrustalliance.net/the-hitrust-assurance-program)
 
 # **Laws and Regulations**
 * CCPA California Consumer Privacy Act [https://oag.ca.gov/privacy/ccpa](https://oag.ca.gov/privacy/ccpa)
