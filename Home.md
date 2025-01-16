@@ -87,6 +87,11 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * Google Cloud Security [https://cloud.google.com/security?hl=en](https://cloud.google.com/security?hl=en)
 * Microsoft Security Hub [https://learn.microsoft.com/en-us/security/](https://learn.microsoft.com/en-us/security/)
 * NVIDIA AI Cybersecurity [https://www.nvidia.com/en-us/solutions/ai/cybersecurity/](https://www.nvidia.com/en-us/solutions/ai/cybersecurity/)
+* Fortinet docs [https://docs.fortinet.com](https://docs.fortinet.com)
+* Elastic resources [https://www.elastic.co/learn](https://www.elastic.co/learn)
+* Arctic Wolf resources [https://arcticwolf.com/resources/](https://arcticwolf.com/resources/)
+* ThreatLocker resources [https://www.threatlocker.com/resources](https://www.threatlocker.com/resources)
+* AppGate resources [https://www.appgate.com/resources](https://www.appgate.com/resources)
 
 # **Reports**
 * Crowdstrike Global Threat Report [https://go.crowdstrike.com/global-threat-report-2024](https://go.crowdstrike.com/global-threat-report-2024.html?utm_campaign=cao&utm_content=crwd-cao-amer-us-en-psp-x-wht-gtr-tct-x_x_x_x-x&utm_medium=sem&utm_source=goog&utm_term=threat%20report&cq_cmp=1705069828&cq_plac=&gad_source=1&gbraid=0AAAAAC-K3YTzAlBoacstJpCDFlGA7TxwP&gclid=Cj0KCQiAvbm7BhC5ARIsAFjwNHvRVAtYRGkZqpGGawG4Ni9X-oMG3MeyfrQO5xq9nvA9lCy_3OKE4o8aAj06EALw_wcB)
