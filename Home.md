@@ -61,6 +61,10 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * NIST SP 800-207 Zero Trust Architecture [https://csrc.nist.gov/pubs/sp/800/207/final](https://csrc.nist.gov/pubs/sp/800/207/final)
 * ISA/IEC 62443 Industrial Control Systems [https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards](https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards)
 
+## Industry
+* Payments Security [https://www.pcisecuritystandards.org/document_library/](https://www.pcisecuritystandards.org/document_library/)
+* Defense Industrial Base Security [https://dodcio.defense.gov/cmmc/About/](https://dodcio.defense.gov/cmmc/About/)
+
 # **Vulnerability Databases**
 * CVE Common Vulnerability Enumeration [https://www.cve.org](https://www.cve.org)
 * CVSS Common Vulnerability Scoring System [https://www.first.org/cvss/](https://www.first.org/cvss/)
@@ -92,6 +96,7 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * Arctic Wolf resources [https://arcticwolf.com/resources/](https://arcticwolf.com/resources/)
 * ThreatLocker resources [https://www.threatlocker.com/resources](https://www.threatlocker.com/resources)
 * AppGate resources [https://www.appgate.com/resources](https://www.appgate.com/resources)
+* Security Scorecard resources [https://securityscorecard.com/resources/](https://securityscorecard.com/resources/)
 
 # **Reports**
 * Crowdstrike Global Threat Report [https://go.crowdstrike.com/global-threat-report-2024](https://go.crowdstrike.com/global-threat-report-2024.html?utm_campaign=cao&utm_content=crwd-cao-amer-us-en-psp-x-wht-gtr-tct-x_x_x_x-x&utm_medium=sem&utm_source=goog&utm_term=threat%20report&cq_cmp=1705069828&cq_plac=&gad_source=1&gbraid=0AAAAAC-K3YTzAlBoacstJpCDFlGA7TxwP&gclid=Cj0KCQiAvbm7BhC5ARIsAFjwNHvRVAtYRGkZqpGGawG4Ni9X-oMG3MeyfrQO5xq9nvA9lCy_3OKE4o8aAj06EALw_wcB)
