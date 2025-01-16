@@ -21,10 +21,13 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 
 ## Privacy Frameworks
 * NIST Privacy Framework [https://www.nist.gov/privacy-framework](https://www.nist.gov/privacy-framework)
+* ISO/IEC 27701 [https://www.iso.org/standard/71670.html](https://www.iso.org/standard/71670.html)
 
 ## AI Frameworks
 * NIST AI Risk Management Framework [https://www.nist.gov/itl/ai-risk-management-framework](https://www.nist.gov/itl/ai-risk-management-framework)
 * OWASP Top 10 for Large Language Models [https://owasp.org/www-project-top-10-for-large-language-model-applications/](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+* ISO/IEC 23894 [https://www.iso.org/standard/77304.html](https://www.iso.org/standard/77304.html)
+* ISO/IEC 42001 [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html)
 
 ## Secure Development Frameworks
 * CSA CCM Cloud Security Alliance Cloud Controls Matrix [https://cloudsecurityalliance.org/research/cloud-controls-matrix](https://cloudsecurityalliance.org/research/cloud-controls-matrix)
