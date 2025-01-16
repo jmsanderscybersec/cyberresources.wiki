@@ -72,6 +72,7 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * ISA/IEC 62443 Industrial Control Systems [https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards](https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards)
 
 # **Vulnerability Databases**
+* CAPEC [https://capec.mitre.org/](https://capec.mitre.org/)
 * CVE Common Vulnerability Enumeration [https://www.cve.org](https://www.cve.org)
 * CVSS Common Vulnerability Scoring System [https://www.first.org/cvss/](https://www.first.org/cvss/)
 * CWE Common Weakness Enumeration [https://cwe.mitre.org](https://cwe.mitre.org)
@@ -117,6 +118,8 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * Wireshark Packet Analysis [https://www.wireshark.org](https://www.wireshark.org)
 * Kali Linux Docs [https://www.kali.org/docs/](https://www.kali.org/docs/)
 * ParrotOS Docs [https://parrotsec.org/docs/](https://parrotsec.org/docs/)
+* Shodan [https://www.shodan.io/](https://www.shodan.io/)
+* Haveibeenpwned [https://haveibeenpwned.com/](https://haveibeenpwned.com/)
 * How does your browser react to bad certificates [https://www.badssl.com](https://www.badssl.com)
 * Fortinet Threat Map [https://threatmap.fortiguard.com](https://threatmap.fortiguard.com)
 * Sonicwall Attack Map [https://attackmap.sonicwall.com/live-attack-map/](https://attackmap.sonicwall.com/live-attack-map/)
