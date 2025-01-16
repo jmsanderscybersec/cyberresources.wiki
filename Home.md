@@ -99,12 +99,16 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * Nessus Vulnerability Scanner [https://www.tenable.com/products/nessus/nessus-essentials](https://www.tenable.com/products/nessus/nessus-essentials)
 * Burpsuite Web App Testing [https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install](https://portswigger.net/burp/documentation/desktop/getting-started/download-and-install)
 * Wireshark Packet Analysis [https://www.wireshark.org](https://www.wireshark.org)
+* Kali Linux Docs [https://www.kali.org/docs/](https://www.kali.org/docs/)
+* ParrotOS Docs [https://parrotsec.org/docs/](https://parrotsec.org/docs/)
 * How does your browser react to bad certificates [https://www.badssl.com](https://www.badssl.com)
 * Fortinet Threat Map [https://threatmap.fortiguard.com](https://threatmap.fortiguard.com)
 * Sonicwall Attack Map [https://attackmap.sonicwall.com/live-attack-map/](https://attackmap.sonicwall.com/live-attack-map/)
 * VIM Cheat Sheet [https://vim.rtorr.com](https://vim.rtorr.com)
 * Ports [https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
 * OSI Model [https://en.wikipedia.org/wiki/OSI_model](https://en.wikipedia.org/wiki/OSI_model)
+* KnowBe4 - Free Tools [https://www.knowbe4.com/free-cybersecurity-tools](https://www.knowbe4.com/free-cybersecurity-tools)
+* SecurityOnion [https://securityonionsolutions.com/software](https://securityonionsolutions.com/software)
 
 # **Cryptography / Encryption**
 * FIPS197 AES [https://csrc.nist.gov/pubs/fips/197/final](https://csrc.nist.gov/pubs/fips/197/final)
