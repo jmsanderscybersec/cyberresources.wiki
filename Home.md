@@ -37,6 +37,10 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * MITRE ATT&CK [https://attack.mitre.org](https://attack.mitre.org)
 * OWASP Top 10 [https://owasp.org/www-project-top-ten/](https://owasp.org/www-project-top-ten/)
 
+## Industry
+* Payments Security [https://www.pcisecuritystandards.org/document_library/](https://www.pcisecuritystandards.org/document_library/)
+* Defense Industrial Base Security [https://dodcio.defense.gov/cmmc/About/](https://dodcio.defense.gov/cmmc/About/)
+
 # **Laws and Regulations**
 * CCPA California Consumer Privacy Act [https://oag.ca.gov/privacy/ccpa](https://oag.ca.gov/privacy/ccpa)
 * CFAA Computer Fraud and Abuse Act [https://uscode.house.gov/view.xhtml?req=(title:18%20section:1030%20edition:prelim)](https://uscode.house.gov/view.xhtml?req=(title:18%20section:1030%20edition:prelim))
@@ -62,10 +66,6 @@ by: Josh Sanders [https://www.linkedin.com/in/joshuasanders83/](https://www.link
 * NIST SP 800-204 DevSecOps [https://csrc.nist.gov/pubs/sp/800/204/d/final](https://csrc.nist.gov/pubs/sp/800/204/d/final)
 * NIST SP 800-207 Zero Trust Architecture [https://csrc.nist.gov/pubs/sp/800/207/final](https://csrc.nist.gov/pubs/sp/800/207/final)
 * ISA/IEC 62443 Industrial Control Systems [https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards](https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards)
-
-## Industry
-* Payments Security [https://www.pcisecuritystandards.org/document_library/](https://www.pcisecuritystandards.org/document_library/)
-* Defense Industrial Base Security [https://dodcio.defense.gov/cmmc/About/](https://dodcio.defense.gov/cmmc/About/)
 
 # **Vulnerability Databases**
 * CVE Common Vulnerability Enumeration [https://www.cve.org](https://www.cve.org)
